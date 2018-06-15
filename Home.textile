@@ -1,0 +1,8 @@
+Welcome to the recetas wiki!
+
+Es para que me queden organizadas y quizás a alguien les sirve
+
+
+Script en Python para recuperar tablas de documentos en word, aunque estén corruptos
+ 
+
